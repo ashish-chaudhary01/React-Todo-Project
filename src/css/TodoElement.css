@@ -1,0 +1,29 @@
+li {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 12px;
+  width: 100%;
+  border: 1px solid #ccc;
+}
+
+.togglebtn {
+  font-size: 1.5rem;
+  color: green;
+}
+
+.dtbtn {
+  font-size: 1.5rem;
+  color: red;
+}
+
+.dtbtn:hover {
+  transform: scale(110%);
+}
+
+.todo {
+  flex: 1;
+  margin-left: 15px;
+  margin-right: 15px;
+  font-size: 1.2rem;
+  color: #818eb4;
+}

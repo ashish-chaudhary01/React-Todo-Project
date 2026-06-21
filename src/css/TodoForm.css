@@ -1,0 +1,43 @@
+.form {
+  margin-top: 15px;
+  width: 100%;
+  height: 50px;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.input-box {
+  flex: 1;
+  height: 50px;
+  outline: none;
+  border: none;
+  border: 2px solid #ccc;
+  padding: 6px 12px;
+}
+
+.addbtn {
+  height: 100%;
+  font-size: 1.2rem;
+  font-weight: 400;
+  background-color: #af7eeb;
+  color: #fff;
+  padding: 0 30px;
+}
+
+.addbtn:hover {
+  opacity: 0.9;
+}
+.addbtn:active {
+  transform: scale(95%);
+}
+
+@media (max-width: 430px) {
+  .input-box {
+    width: 75%;
+  }
+  .addbtn {
+    width: 25%;
+    font-size: 1rem;
+    padding: 0;
+  }
+}

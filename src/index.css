@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --text: #2d3748;
+  --text-h: #1a202c;
+  --bg: #fff;
+  --border: #e2e8f0;
+  --code-bg: #f7fafc;
+  --accent: #667eea;
+  --accent-bg: rgba(102, 126, 234, 0.1);
+  --accent-border: rgba(102, 126, 234, 0.3);
+  --social-bg: rgba(247, 250, 252, 0.8);
+  --shadow:
+    rgba(0, 0, 0, 0.1) 0 10px 25px -5px, rgba(0, 0, 0, 0.05) 0 4px 6px -2px;
+
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+  --heading: system-ui, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #e3e9ff;
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  user-select: none;
+}
+
+@media (max-width: 430px) {
+  body {
+    display: block;
+  }
+}
